@@ -12,8 +12,6 @@
 <img width="1016" height="960" alt="image" src="https://github.com/user-attachments/assets/34bdb7de-0f0f-420c-aeee-9dfbf8787637" />
 
 
-*(Place your dashboard screenshot at `docs/dashboard_preview.png` / Ekran görüntüsünü `docs/dashboard_preview.png` konumuna ekleyebilirsiniz.)*
-
 ---
 
 ## Key Features / Temel Özellikler
