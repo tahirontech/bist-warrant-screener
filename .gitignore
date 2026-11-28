@@ -1,0 +1,24 @@
+# Environment & Secrets
+.env
+.streamlit/secrets.toml
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Bytecode & Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local Data Caches
+data/*.csv
+data/*.parquet
+data/warrants_cache_meta.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
