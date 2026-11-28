@@ -1,4 +1,4 @@
-# BIST Dynamic Warrant Screener & BSM Simulator (`bist-warrant-screener`)
+<img width="1016" height="960" alt="image" src="https://github.com/user-attachments/assets/9e1b7c67-c8d9-4c1d-8ebf-e726285c0b1a" /># BIST Dynamic Warrant Screener & BSM Simulator (`bist-warrant-screener`)
 
 > **EN:** A modular quantitative warrant screener, Black-Scholes-Merton (BSM) pricing engine, scenario simulator, and Gemini Flash AI strategy layer for active Borsa Istanbul (BIST) European Call/Put warrants.  
 > **TR:** Borsa İstanbul'da (BIST) işlem gören aktif Avrupa tipi Alım (Call) ve Satım (Put) varantları için modüler bir kantitatif tarama, Black-Scholes-Merton (BSM) fiyatlama, senaryo simülasyonu ve Gemini Flash AI strateji motoru.
@@ -8,6 +8,9 @@
 ## Dashboard Preview / Arayüz Önizlemesi
 
 ![BIST Dynamic Warrant Screener Dashboard](docs/dashboard_preview.png)
+
+<img width="1016" height="960" alt="image" src="https://github.com/user-attachments/assets/34bdb7de-0f0f-420c-aeee-9dfbf8787637" />
+
 
 *(Place your dashboard screenshot at `docs/dashboard_preview.png` / Ekran görüntüsünü `docs/dashboard_preview.png` konumuna ekleyebilirsiniz.)*
 
